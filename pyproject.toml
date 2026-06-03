@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leather-cad"
+version = "0.1.0"
+description = "レーザーカッター用の2D革パターン (DXF/SVG) をパラメトリック生成する"
+requires-python = ">=3.9"
+dependencies = [
+    "ezdxf>=1.4",
+    "svgwrite>=1.4",
+]
+
+[tool.setuptools]
+packages = ["leather_cad"]

@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# 生成物 (型紙の出力。必要なら品目ごとに個別管理)
+*.dxf
+*.svg
